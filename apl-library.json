@@ -1,0 +1,20 @@
+{
+  "name": "ariadne_graphql_modules",
+  "package": "ariadne-graphql-modules",
+  "version": "1.0.0",
+  "title": "مكتبة ariadne_graphql_modules للغة APL",
+  "description": "مكتبة ariadne_graphql_modules للغة APL. كلمات عربية للغة APL تلف حزمة ariadne_graphql_modules.",
+  "entry": "ariadne_graphql_modules_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ariadne-graphql-modules"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ariadne_graphql_modules"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ariadne_graphql_modules"
+}
