@@ -1,3 +1,5 @@
+Last updated: 2026-12-22
+
 # مكتبة ariadne_graphql_modules للغة APL
 
 مكتبة ariadne_graphql_modules للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ariadne_graphql_modules`.
